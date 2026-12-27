@@ -1,0 +1,5 @@
+node_modules/
+*.log
+tok.txt
+curlauth.cfg
+poll.log
